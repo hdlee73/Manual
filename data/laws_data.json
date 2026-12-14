@@ -1,22 +1,22 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-11-23T09:16:40+09:00",
+ "generated_at": "2026-12-14T18:19:31+09:00",
  "generator": "scripts/sync_laws.py (법제처 Open API)",
  "sources": {
   "CMA-L": {
    "name": "자본시장과 금융투자업에 관한 법률",
-   "mst": "285957",
+   "mst": "289411",
    "lawId": "010513",
-   "promulgated": "2026-05-12",
-   "effective": "2026-11-13",
+   "promulgated": "2026-09-08",
+   "effective": "2026-12-09",
    "pending": []
   },
   "CMA-D": {
    "name": "자본시장과 금융투자업에 관한 법률 시행령",
+   "mst": "292487",
    "lawId": "010817",
-   "mst": "291669",
-   "promulgated": "2026-11-10",
-   "effective": "2026-11-13",
+   "promulgated": "2026-12-08",
+   "effective": "2026-12-09",
    "pending": []
   },
   "CMA-R": {
